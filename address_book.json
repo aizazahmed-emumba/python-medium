@@ -1,0 +1,20 @@
+{
+  "alice": {
+    "name": "Alice",
+    "phone": "555-1212",
+    "email": "alice@example.com",
+    "address": "123 Main St"
+  },
+  "bob": {
+    "name": "Bob",
+    "phone": "555-3434",
+    "email": "bob@example.com",
+    "address": "456 Oak Ave"
+  },
+  "aizaz": {
+    "name": "aizaz",
+    "phone": "03239595626",
+    "email": "",
+    "address": ""
+  }
+}
